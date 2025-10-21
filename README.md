@@ -57,3 +57,42 @@ Angular CLI does not come with an end-to-end testing framework by default. You c
 ## Additional Resources
 
 For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+
+---
+
+## JSON model example (what I added)
+
+This repository now includes a small example where the parent component defines a JSON string, parses it, and displays the parsed items in the template.
+
+- Parent component: `src/app/app.ts` — defines `modelJson`, `parseModel()` and exposes `model` and `parseError`.
+- Template: `src/app/app.html` — shows a "Model preview" table and the raw JSON string.
+
+Quick commands (npm)
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start dev server:
+
+```bash
+npm start
+```
+
+Build for production:
+
+```bash
+npm run build
+```
+
+Note about PowerShell (Windows only):
+
+If you're using PowerShell on Windows and need to change the execution policy to run local scripts, run:
+
+```powershell
+Set-ExecutionPolicy RemoteSigned -Scope CurrentUser
+```
+
+This step is not necessary on Linux/macOS.
